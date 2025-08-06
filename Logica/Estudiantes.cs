@@ -290,7 +290,7 @@ namespace Logica
                 buscarEstudiante("");
             }
         }
-        public void Eliminar()
+        public void Eliminar()//
         {
             if (_IdEstudiante.Equals(0))//no ha seleccionado ningun dato
             {
