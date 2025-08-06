@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.7.34221.43
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "App_Estudiantes_Carlos", "App_Estudiantes_Carlos\App_Estudiantes_Carlos.csproj", "{738D80E3-9E66-4363-B253-6A37EAF343D5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Data", "Data\Data.csproj", "{3C3C07CE-11D7-47EF-80CA-10164E0F05DB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Logica", "Logica\Logica.csproj", "{4B440285-8536-4BFA-8F85-39083523B5E8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{738D80E3-9E66-4363-B253-6A37EAF343D5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{738D80E3-9E66-4363-B253-6A37EAF343D5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{738D80E3-9E66-4363-B253-6A37EAF343D5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{738D80E3-9E66-4363-B253-6A37EAF343D5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3C3C07CE-11D7-47EF-80CA-10164E0F05DB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3C3C07CE-11D7-47EF-80CA-10164E0F05DB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3C3C07CE-11D7-47EF-80CA-10164E0F05DB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3C3C07CE-11D7-47EF-80CA-10164E0F05DB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4B440285-8536-4BFA-8F85-39083523B5E8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4B440285-8536-4BFA-8F85-39083523B5E8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4B440285-8536-4BFA-8F85-39083523B5E8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4B440285-8536-4BFA-8F85-39083523B5E8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E2FD74F4-76B3-4590-ABD6-4EE4C7BE966D}
+	EndGlobalSection
+EndGlobal
